@@ -1,9 +1,17 @@
 {
   "name": "thank-you-tweet-button-003",
-  "version": "8.0.3",
+  "version": "0.0.0-development",
   "homepage": "https://github.com/codesweetly/thank-you-tweet-button-003#readme",
   "description": "Easy-to-use tweet button for saying thank you to @oluwatobiss.",
   "main": "tweetButton.js",
+  "exports": {
+    ".": "./tweetButton.js",
+    "./style.css": "./style.css"
+  },
+  "scripts": {
+    "test": "jest --config jest.config.js",
+    "prepare": "husky"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/codesweetly/thank-you-tweet-button-003.git"
@@ -12,12 +20,11 @@
     "url": "https://github.com/codesweetly/thank-you-tweet-button-003/issues",
     "email": "contact@codesweetly.com"
   },
-  "scripts": {
-    "release": "dotenv release-it --",
-    "test": "jest --config jest.config.json",
-    "prepare": "husky"
-  },
-  "files": [],
+  "files": [
+    "./style.css",
+    "./generateStarIcons.js",
+    "./showError.js"
+  ],
   "keywords": [
     "tweet",
     "twitter",
@@ -29,14 +36,11 @@
   "license": "MIT",
   "type": "commonjs",
   "devDependencies": {
-    "@babel/preset-env": "^7.26.9",
-    "@commitlint/cli": "^19.8.0",
-    "@commitlint/config-conventional": "^19.8.0",
-    "@release-it/conventional-changelog": "^10.0.0",
-    "dotenv-cli": "^8.0.0",
+    "@babel/preset-env": "^7.29.2",
+    "@commitlint/cli": "^20.5.0",
+    "@commitlint/config-conventional": "^20.5.0",
     "husky": "^9.1.7",
-    "jest": "^29.7.0",
-    "jest-environment-jsdom": "^29.7.0",
-    "release-it": "^18.1.2"
+    "jest": "^30.3.0",
+    "jest-environment-jsdom": "^30.3.0"
   }
 }

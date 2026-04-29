@@ -40,11 +40,18 @@ pnpm add thank-you-tweet-button-003
 
 ## Usage
 
+Import the library and its stylesheet, and use it as shown below:
+
 ```js
 import { tweetButton } from "thank-you-tweet-button-003";
+import "thank-you-tweet-button-003/style.css";
 
 document.YourDOMNode.appendChild(tweetButton());
 ```
+
+### Why import the stylesheet?
+
+The components rely on predefined CSS classes for styling. Importing the stylesheet once ensures consistent application of these styles across all components.
 
 ## Dev Dependencies
 
@@ -52,4 +59,3 @@ document.YourDOMNode.appendChild(tweetButton());
 - [commitlint](https://commitlint.js.org)
 - [Husky](https://github.com/typicode/husky)
 - [Jest](https://github.com/jestjs/jest)
-- [jest-environment-jsdom](https://www.npmjs.com/package/jest-environment-jsdom)
